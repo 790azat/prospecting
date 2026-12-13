@@ -371,6 +371,7 @@ https://food-republic.com,10,"похоже, только один язык (ту
 https://fooddepot.am,25,"похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера; нет онлайн-брони/заказа",https://fooddepot.am,2026-12-07
 https://foodtime.am/,10,"похоже, только один язык (туристы не поймут)",https://foodtime.am/,2026-11-27
 https://frankmeat.am,25,"старый jQuery 1.10; сделан на конструкторе (ограничения, нет своей админки); похоже, только один язык (туристы не поймут)",https://frankmeat.am,2026-11-27
+https://fryburger.am/,,"сайт не ответил серверу проверки (TimeoutError), проверить вручную",https://fryburger.am/,2026-12-13
 https://fryday.am/,10,вёрстка таблицами (2000-е годы),https://fryday.am/,2026-11-27
 https://futurediner.am/,0,,https://futuredinersite.ucraft.site/,2026-11-27
 https://garage88yerevan.business.site/,100,"сайт на Google business.site, Google отключил такие сайты в 2024: ссылка ведёт в пустоту",https://garage88yerevan.business.site/,2026-11-27
@@ -433,6 +434,7 @@ https://invino.am,20,"похоже, только один язык (турист
 https://iq-chip.com/,10,"похоже, только один язык (туристы не поймут)",https://iq-chip.com/,2026-11-27
 https://israelori.am/,20,"похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера",https://www.israelori.am/,2026-11-27
 https://ivet.com,10,"похоже, только один язык (туристы не поймут)",https://ivet.com,2026-09-30
+https://iykyk.am/,25,"сделан на конструкторе (ограничения, нет своей админки); похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера",https://iykyk.am/,2026-12-13
 https://jamon.am/,20,"похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера",https://jamon.am/,2026-11-27
 https://jazzve.am/,85,сайт выдаёт ошибку HTTP 500,https://jazzve.am/,2026-11-27
 https://jnj.am/,,"сайт не ответил серверу проверки (TimeoutError), проверить вручную",https://jnj.am/,2026-11-27
@@ -610,6 +612,7 @@ https://tsiran.am/,15,"сделан на конструкторе (ограни�
 https://tufenkianrestaurant.com,0,,https://tufenkianheritage.com/,2026-11-27
 https://tuttopizzavanadzor.netlify.app/,10,"похоже, только один язык (туристы не поймут)",https://tuttopizzavanadzor.netlify.app/,2026-11-29
 https://umami.am,100,домен не работает (не продлён или не настроен),https://umami.am,2026-11-27
+https://upfrontyvn.am/,0,,https://upfrontyvn.am/,2026-12-13
 https://urartuonline.am,10,"похоже, только один язык (туристы не поймут)",https://urartuonline.am,2026-11-27
 https://urartuonline.am/,10,"похоже, только один язык (туристы не поймут)",https://urartuonline.am/,2026-11-27
 https://us.sahajayoga.org/,10,нет кликабельного телефона/мессенджера,https://us.sahajayoga.org/,2026-09-30
@@ -633,7 +636,7 @@ https://www.14hotel.com/,0,,https://14hotel.com/,2026-11-27
 https://www.379beer.am/,25,"похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера; нет онлайн-брони/заказа",https://www.379beer.am/,2026-11-27
 https://www.accorhotels.com/gb/hotel-7309-ibis-yerevan-center/index.shtml,100,домен не работает (не продлён или не настроен),https://www.accorhotels.com/gb/hotel-7309-ibis-yerevan-center/index.shtml,2026-11-27
 https://www.achajour.am/,30,"вёрстка таблицами (2000-е годы); похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера",https://www.achajour.am/en/,2026-11-27
-https://www.airbnb.at/rooms/1650835683234644084?guests=1&adults=10&s=67,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.airbnb.at/rooms/1650835683234644084?guests=1&adults=10&s=67,2026-11-11
+https://www.airbnb.at/rooms/1650835683234644084?guests=1&adults=10&s=67,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.airbnb.at/rooms/1650835683234644084?guests=1&adults=10&s=67,2026-12-13
 https://www.airbnb.at/rooms/1650835683234644084?guests=1&adults=10&s=67&unique_share_id=d378eaa3-7966-4175-8780-d7a7f0480a04,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.airbnb.at/rooms/1650835683234644084?guests=1&adults=10&s=67&unique_share_id=d378eaa3-7966-4175-8780-d7a7f0480a04,2026-12-12
 https://www.airbnb.com.au/rooms/1645672993215622487,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.airbnb.com.au/rooms/1645672993215622487,2026-11-27
 https://www.airbnb.com/rooms/1204151078267396549,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.airbnb.com/rooms/1204151078267396549,2026-11-27
@@ -713,12 +716,12 @@ https://www.facebook.com/TitanSupermarkets/,100,"своего сайта нет,
 https://www.facebook.com/beautysalonLK/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/beautysalonLK/,2026-11-11
 https://www.facebook.com/beautysalonLK/?ref=settings,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/beautysalonLK/?ref=settings,2026-12-12
 https://www.facebook.com/buffetlunchhouse/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/buffetlunchhouse/,2026-11-27
-https://www.facebook.com/cascaderoyal/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/cascaderoyal/,2026-11-11
+https://www.facebook.com/cascaderoyal/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/cascaderoyal/,2026-12-13
 https://www.facebook.com/ktormGyumri/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/ktormGyumri/,2026-11-27
 https://www.facebook.com/mandarinhotelyerevan/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/mandarinhotelyerevan/,2026-11-27
 https://www.facebook.com/mazaheracumvoskovv/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/mazaheracumvoskovv/,2026-11-27
 https://www.facebook.com/mgsupermarketarmenia,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/mgsupermarketarmenia,2026-11-27
-https://www.facebook.com/pages/Arevik-Lounge/312425418768379,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/pages/Arevik-Lounge/312425418768379,2026-11-11
+https://www.facebook.com/pages/Arevik-Lounge/312425418768379,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/pages/Arevik-Lounge/312425418768379,2026-12-13
 https://www.facebook.com/pages/Arevik-Lounge/312425418768379?fref=ts,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/pages/Arevik-Lounge/312425418768379?fref=ts,2026-12-12
 https://www.facebook.com/pages/Derian-Kebab/189507504575150,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/pages/Derian-Kebab/189507504575150,2026-11-27
 https://www.facebook.com/people/WHITE-HOTEL/100095178164643/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.facebook.com/people/WHITE-HOTEL/100095178164643/,2026-11-27
@@ -740,7 +743,7 @@ https://www.grandresortjermuk.com/,0,,https://grandresortjermuk.com/,2026-11-27
 https://www.groundzero.am/,20,"похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера",https://www.groundzero.am/,2026-11-27
 https://www.hardrock.com/location/yerevan,85,сайт выдаёт ошибку HTTP 404,https://www.hardrock.com/location/yerevan,2026-11-29
 https://www.hardrock.com/location/yerevan/,85,сайт выдаёт ошибку HTTP 404,https://www.hardrock.com/location/yerevan/,2026-11-27
-https://www.hatis.am/,0,,https://www.hatis.am/,2026-11-12
+https://www.hatis.am/,0,,https://www.hatis.am/,2026-12-13
 https://www.hayarmtour.am/,10,грузится медленно (4.8 c),https://hayarmtour.am/,2026-11-27
 https://www.helix.am/,10,"похоже, только один язык (туристы не поймут)",https://www.helix.am/,2026-09-30
 https://www.hilton.com/en/hotels/evnyedi-doubletree-yerevan-city-centre/,,"сайт не пускает бота (HTTP 403), проверить вручную",https://www.hilton.com/en/hotels/evnyedi-doubletree-yerevan-city-centre/,2026-11-27
@@ -759,7 +762,7 @@ https://www.implantclinic.am/,15,"сделан на конструкторе (о
 https://www.individuumdental.com,100,домен не работает (не продлён или не настроен),https://www.individuumdental.com,2026-11-27
 https://www.instagram.com/202f.alternative/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.instagram.com/202f.alternative/,2026-11-27
 https://www.instagram.com/ando_the_professionals_salon,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.instagram.com/ando_the_professionals_salon,2026-11-27
-https://www.instagram.com/apartmentsinyerevan,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.instagram.com/apartmentsinyerevan,2026-11-11
+https://www.instagram.com/apartmentsinyerevan,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.instagram.com/apartmentsinyerevan,2026-12-13
 https://www.instagram.com/apartmentsinyerevan?igsh=a3MyMGFyN2RzOW9h&utm_source=qr,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.instagram.com/apartmentsinyerevan?igsh=a3MyMGFyN2RzOW9h&utm_source=qr,2026-12-12
 https://www.instagram.com/banderego/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.instagram.com/banderego/,2026-11-27
 https://www.instagram.com/bar_relokant/,100,"своего сайта нет, вместо него ссылка на соцсеть/агрегатор",https://www.instagram.com/bar_relokant/,2026-12-12
@@ -801,6 +804,7 @@ https://www.mimino.info/,55,"сертификат HTTPS сломан (брауз
 https://www.monkhauscocktailbar.com/,100,домен не работает (не продлён или не настроен),https://www.monkhauscocktailbar.com/,2026-11-27
 https://www.monopatisserie.com/,20,"похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера",https://www.monopatisserie.com/,2026-11-27
 https://www.morena.am/,,"сайт не пускает бота (HTTP 503), проверить вручную",https://www.morena.am/,2026-11-27
+https://www.mrbyte.am/SHAURMAHOUSE/menu/25,20,"похоже, только один язык (туристы не поймут); нет кликабельного телефона/мессенджера",https://www.mrbyte.am/SHAURMAHOUSE/menu/25,2026-12-13
 https://www.mrgyros.am/,15,в подвале © 2020: сайт давно не обновляли,https://www.mrgyros.am/,2026-11-27
 https://www.nerobean.am/,10,грузится медленно (4.3 c),https://nerobean.am/,2026-11-27
 https://www.nerobean.coffee/,100,домен не работает (не продлён или не настроен),https://www.nerobean.coffee/,2026-11-27
